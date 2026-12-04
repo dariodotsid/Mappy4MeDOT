@@ -34,3 +34,5 @@ Servi la cartella con un web server locale (per esempio `python -m http.server 8
 Se dopo la pubblicazione sono ancora visibili vecchie tessere disallineate, chiudi e riapri la PWA; se necessario cancella i dati del sito per forzare l'aggiornamento del Service Worker.
 
 Il caricamento delle tessere dipende dalla disponibilità del server pubblico OpenStreetMap: un HTTP 403 non è un errore di posizionamento CSS e non è aggirato dal progetto.
+
+Il file `leaflet-layout.css` fornisce gli stili strutturali essenziali di Leaflet come fallback locale. Il foglio Leaflet completo continua a essere richiesto dal CDN.
