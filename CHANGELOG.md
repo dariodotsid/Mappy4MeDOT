@@ -1,13 +1,13 @@
 # Changelog
 
+## [0.1.2.ALT] - 2026-12-04
+### Aggiunto
+- Selettore di tre cartografie raster senza chiave nel codice: OpenStreetMap Standard, OpenTopoMap, CyclOSM.
+- Bussola attivabile dall'utente, con richiesta permessi se necessaria e indicatore orientato dai sensori assoluti del dispositivo.
+- Messaggi per sensore o orientamento non disponibile.
+### Mantenuto
+- MapLibre, GPS, indicatore precisione, zoom, PWA, licenza e struttura dell'interfaccia.
+- Ripristino del cerchio di precisione GPS dopo cambio stile.
+
 ## [0.1.1.ALT] - 2026-12-04
-### Correzione
-- Rimossa la chiamata inesistente `maplibregl.supported()` che impediva l'inizializzazione della mappa.
-
-### Fork sperimentale dalla baseline 0.1.1
-- Sostituito Leaflet con MapLibre GL JS 4.7.1.
-- Mantenuti OpenStreetMap Standard (raster 256 px), GPS, precisione, zoom, PWA e interfaccia.
-- Cache PWA separata, manifest con identificativo della variante ALT.
-- Nessuna API key richiesta dal codice.
-
-La release ALT non sostituisce la baseline principale 0.1.1.
+- Fork MapLibre dalla 0.1.1; corretto il controllo errato `maplibregl.supported()`.
