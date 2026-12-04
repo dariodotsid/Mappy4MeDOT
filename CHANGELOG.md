@@ -2,6 +2,13 @@
 
 Le modifiche sono elencate per versione.
 
+## [0.1.1] - 2026-12-04
+### Corretto
+- Correzione layout delle tessere Leaflet e refresh della cache PWA, senza cambiare numero di versione.
+- Sostituito il server di tessere OSM che restituiva HTTP 403 con CARTO Voyager (dati OpenStreetMap).
+- Registrazione Service Worker con messaggio diagnostico in caso di errore.
+- Installazione Service Worker tollerante a singoli errori di cache, senza cambiare le funzionalita della v0.1.0.
+
 ## [0.1.0] - 2026-12-04
 ### Aggiunto
 - Prima release PWA di Mappy4MeDOT.

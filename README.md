@@ -1,9 +1,9 @@
 # Mappy4MeDOT
 
-PWA cartografica per Android e desktop. **Release 0.1.0**.
+PWA cartografica per Android e desktop. **Release 0.1.1**.
 
 ## Funzioni
-- Mappa OpenStreetMap interattiva tramite Leaflet.
+- Mappa OpenStreetMap interattiva tramite Leaflet, tessere CARTO Voyager.
 - Geolocalizzazione GPS su richiesta, con indicazione della precisione.
 - Zoom e interfaccia responsive.
 - Installazione PWA con manifest, icone e service worker.
@@ -15,9 +15,9 @@ PWA cartografica per Android e desktop. **Release 0.1.0**.
 4. Apri `https://TUO-UTENTE.github.io/Mappy4MeDOT/` (sostituisci TUO-UTENTE con il tuo username).
 5. In Chrome su Android, apri il menu e scegli **Installa app** o **Aggiungi a schermata Home**, a seconda del browser.
 
-La PWA richiede HTTPS o localhost. Non è installabile come PWA da un semplice file `file://`.
+La PWA richiede HTTPS o localhost. In caso di errore Service Worker controlla Console e Application > Service Workers negli strumenti sviluppatore del browser. Non è installabile come PWA da un semplice file `file://`.
 
-## Limiti v0.1.0
+## Limiti v0.1.1
 - Connessione necessaria per la libreria Leaflet caricata da CDN e per le tessere della mappa.
 - Il service worker conserva solo i file locali dell'interfaccia, **non** le mappe offline.
 - Il GPS richiede permesso e un dispositivo/browser compatibile.
@@ -29,3 +29,6 @@ Il materiale originale del progetto è distribuito con **Creative Commons Attrib
 
 ## Sviluppo locale
 Servi la cartella con un web server locale (per esempio `python -m http.server 8000`) e apri `http://localhost:8000`. La visualizzazione della mappa richiede Internet.
+
+## Correzione layout v0.1.1
+Se dopo la pubblicazione sono ancora visibili vecchie tessere disallineate, chiudi e riapri la PWA; se necessario cancella i dati del sito per forzare l'aggiornamento del Service Worker.
