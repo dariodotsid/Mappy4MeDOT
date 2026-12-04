@@ -6,7 +6,7 @@
     window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js')
       .catch(error => { console.error('Service Worker:', error); say('PWA: registrazione non riuscita (' + (error.message || 'errore sconosciuto') + ').'); }));
   }
-  if (typeof maplibregl === 'undefined' || !maplibregl.supported()) {
+  if (typeof maplibregl === 'undefined' || typeof maplibregl.Map !== 'function') {
     say('MapLibre non disponibile: verifica connessione e supporto WebGL del dispositivo.');
     return;
   }
