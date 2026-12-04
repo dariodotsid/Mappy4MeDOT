@@ -1,1 +1,27 @@
-{"name":"Mappy4MeDOT","short_name":"Mappy4Me","description":"Mappa outdoor gratuita e posizione GPS","id":"./","start_url":"./","scope":"./","display":"standalone","background_color":"#f0f5f1","theme_color":"#103c36","lang":"it","orientation":"any","icons":[{"src":"./icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},{"src":"./icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]}
+{
+  "name": "Mappy4MeDOT ALT",
+  "short_name": "Mappy4Me ALT",
+  "description": "Mappa outdoor gratuita e posizione GPS",
+  "id": "./?variant=alt",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f0f5f1",
+  "theme_color": "#103c36",
+  "lang": "it",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

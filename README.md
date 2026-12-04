@@ -1,38 +1,27 @@
-# Mappy4MeDOT
+# Mappy4MeDOT 0.1.1.ALT
 
-PWA cartografica per Android e desktop. **Release 0.1.1**.
+Fork sperimentale di **Mappy4MeDOT 0.1.1** con **MapLibre GL JS** al posto di Leaflet.
 
-## Funzioni
-- Mappa OpenStreetMap interattiva tramite Leaflet, tessere OpenStreetMap Standard.
-- Geolocalizzazione GPS su richiesta, con indicazione della precisione.
-- Zoom e interfaccia responsive.
-- Installazione PWA con manifest, icone e service worker.
+## Funzionalità conservate
+- Mappa OpenStreetMap Standard senza API key (raster 256 px).
+- GPS su richiesta, marker di posizione e cerchio di precisione.
+- Zoom +/−, mappa touch e interfaccia responsive.
+- PWA installabile su Android, manifest, icone e service worker.
 
-## Pubblicazione su GitHub Pages
-1. Crea un repository pubblico chiamato `Mappy4MeDOT`.
-2. Carica **il contenuto di questa cartella** nella radice del repository, inclusi `index.html`, `manifest.webmanifest`, `sw.js` e `icons/`.
-3. In **Settings > Pages**, scegli **Deploy from a branch**, branch `main`, cartella `/ (root)` e salva.
-4. Apri `https://TUO-UTENTE.github.io/Mappy4MeDOT/` (sostituisci TUO-UTENTE con il tuo username).
-5. In Chrome su Android, apri il menu e scegli **Installa app** o **Aggiungi a schermata Home**, a seconda del browser.
+## Pubblicazione
+1. Carica **il contenuto** della cartella `Mappy4MeDOT-ALT` nella radice di un repository GitHub Pages dedicato oppure in una sottocartella pubblicata del repository esistente.
+2. Attiva GitHub Pages per il ramo e la cartella corretti.
+3. Apri il sito in Chrome Android tramite HTTPS e usa **Installa app** dal menu.
+4. Se aggiorni una precedente installazione nello stesso URL, elimina i dati del sito per evitare risorse in cache.
 
-La PWA richiede HTTPS o localhost. In caso di errore Service Worker controlla Console e Application > Service Workers negli strumenti sviluppatore del browser. Non è installabile come PWA da un semplice file `file://`.
+**Attenzione:** se la variante ALT viene pubblicata nella stessa identica directory della versione principale, sostituirà i suoi file. Per mantenere entrambe, usa URL diversi (per esempio `/Mappy4MeDOT/alt/` per ALT), e carica in tale sottocartella i file ALT.
 
-## Limiti v0.1.1
-- Connessione necessaria per la libreria Leaflet caricata da CDN e per le tessere della mappa.
-- Il service worker conserva solo i file locali dell'interfaccia, **non** le mappe offline.
-- Il GPS richiede permesso e un dispositivo/browser compatibile.
-- Nessuna registrazione percorso, GPX o routing in questa release.
-- Nessun account e nessun backend applicativo. Il provider delle tessere riceve richieste di rete necessarie alla visualizzazione.
+## Requisiti e limiti
+- Browser con WebGL e geolocalizzazione autorizzata; HTTPS o localhost per GPS/PWA.
+- Internet necessario per MapLibre da CDN e per le tessere OSM. Nessuna mappa offline.
+- Il server pubblico OSM può rispondere 403; il codice non aggira blocchi o limiti di utilizzo.
+- Nessun GPX, registrazione percorsi o routing nella baseline.
+- Non è garantita l'installabilità su ogni browser Android.
 
-## Licenza
-Il materiale originale del progetto è distribuito con **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)**, vedi [LICENSE.md](LICENSE.md). La clausola NC vieta l'uso commerciale: questa **non è una licenza open source approvata OSI**. Componenti di terzi e dati cartografici restano soggetti alle rispettive licenze, vedi [ATTRIBUTION.md](ATTRIBUTION.md).
-
-## Sviluppo locale
-Servi la cartella con un web server locale (per esempio `python -m http.server 8000`) e apri `http://localhost:8000`. La visualizzazione della mappa richiede Internet.
-
-## Correzione layout v0.1.1 (OSM)
-Se dopo la pubblicazione sono ancora visibili vecchie tessere disallineate, chiudi e riapri la PWA; se necessario cancella i dati del sito per forzare l'aggiornamento del Service Worker.
-
-Il caricamento delle tessere dipende dalla disponibilità del server pubblico OpenStreetMap: un HTTP 403 non è un errore di posizionamento CSS e non è aggirato dal progetto.
-
-Il file `leaflet-layout.css` fornisce gli stili strutturali essenziali di Leaflet come fallback locale. Il foglio Leaflet completo continua a essere richiesto dal CDN.
+## Licenze
+Materiale originale CC BY-NC 4.0 (non OSI-open-source). Dipendenze e dati terzi mantengono licenze proprie: [LICENSE.md](LICENSE.md), [ATTRIBUTION.md](ATTRIBUTION.md).
