@@ -5,7 +5,7 @@ Dati cartografici © OpenStreetMap contributors. Dati disponibili sotto **Open D
 - https://www.openstreetmap.org/copyright
 - https://opendatacommons.org/licenses/odbl/
 
-Le tessere visualizzate sono servite da **CARTO Voyager** (`basemaps.cartocdn.com`), con dati OpenStreetMap. Attribuzione cartografica: © OpenStreetMap contributors, © CARTO. Informazioni: https://carto.com/attributions . Il servizio pubblico di tessere di terze parti può imporre limiti o cambiare disponibilità: non è garantito per uso illimitato o offline. Non effettuare download massivi delle tessere.
+Le tessere standard sono servite da `tile.openstreetmap.org` e richiedono attribuzione visibile e rispetto della policy: https://operations.osmfoundation.org/policies/tiles/ . Il servizio può restituire HTTP 403 in caso di blocchi o utilizzo non conforme. Non eseguire download massivi o prefetch offline delle tessere.
 
 ## Leaflet
 Libreria JavaScript **Leaflet 1.9.4**, © Leaflet contributors, licenza **BSD 2-Clause**.

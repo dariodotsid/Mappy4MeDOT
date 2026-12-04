@@ -3,7 +3,7 @@
 PWA cartografica per Android e desktop. **Release 0.1.1**.
 
 ## Funzioni
-- Mappa OpenStreetMap interattiva tramite Leaflet, tessere CARTO Voyager.
+- Mappa OpenStreetMap interattiva tramite Leaflet, tessere OpenStreetMap Standard.
 - Geolocalizzazione GPS su richiesta, con indicazione della precisione.
 - Zoom e interfaccia responsive.
 - Installazione PWA con manifest, icone e service worker.
@@ -30,5 +30,7 @@ Il materiale originale del progetto è distribuito con **Creative Commons Attrib
 ## Sviluppo locale
 Servi la cartella con un web server locale (per esempio `python -m http.server 8000`) e apri `http://localhost:8000`. La visualizzazione della mappa richiede Internet.
 
-## Correzione layout v0.1.1
+## Correzione layout v0.1.1 (OSM)
 Se dopo la pubblicazione sono ancora visibili vecchie tessere disallineate, chiudi e riapri la PWA; se necessario cancella i dati del sito per forzare l'aggiornamento del Service Worker.
+
+Il caricamento delle tessere dipende dalla disponibilità del server pubblico OpenStreetMap: un HTTP 403 non è un errore di posizionamento CSS e non è aggirato dal progetto.
